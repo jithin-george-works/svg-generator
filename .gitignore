@@ -1,0 +1,10 @@
+.venv/
+svg-generator/.venv/
+node_modules/
+svg-generator/frontend/node_modules/
+dist/
+svg-generator/frontend/dist/
+.env
+svg-generator/backend/__pycache__
+__pycache__/
+*.pyc
